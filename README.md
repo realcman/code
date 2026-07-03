@@ -1,4 +1,4 @@
-# TASTE Model Implementation - Assignment 2
+# TASTE Model Implementation
 
 This repository contains the implementation of a simplified TASTE (Text-Aligned Speech Tokenization and Embedding) model for MDS5122/AIR5011 Assignment 2.
 
